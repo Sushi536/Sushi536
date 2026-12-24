@@ -1,16 +1,20 @@
-## Hi there 👋
+# Howdy, I'm Sushi536 🪐
 
-<!--
-**Sushi536/Sushi536** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer who enjoys CTFs
 
-Here are some ideas to get you started:
+> Learning by breaking. Python & FastAPI 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Python & pandas, Bash, Python & Django, Swift, Dart, SQL & PostgreSQL.
+
+**What do you do?**
+I'm a self-taught developer. Keep calm and refactor. Based in Geneva Switzerland.
+
+**What are you interested in?**
+Mostly automation and developer tooling.
+
+_Always happy to talk shop._
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
